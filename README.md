@@ -58,4 +58,4 @@ The HUD shows the local player’s health and pollen. Other players can see a be
 
 ## Running the project
 
-The [NetBeans project](Beez-Run/) requires a configured MariaDB database and a valid path to the JDBC driver. The images and animations above come from our project presentation.
+The [NetBeans project](Beez-Run/) requires a configured MariaDB database and a valid path to the JDBC driver.
